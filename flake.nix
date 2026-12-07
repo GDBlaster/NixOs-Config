@@ -3,7 +3,7 @@
 
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs?ref=nixos-unstable";
-    nixpkgs-stable.url = "github:nixos/nixpkgs?ref=nixos-26.05";
+    nixpkgs-stable.url = "github:nixos/nixpkgs?ref=nixos-26.11";
     nixos-wsl.url = "github:nix-community/NixOS-WSL/main";
 
     home-manager = {

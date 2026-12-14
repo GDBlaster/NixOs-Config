@@ -14,7 +14,7 @@
     extraSpecialArgs = {
       inherit inputs;
     };
-    backupFileExtension = ".backup";
+    backupFileExtension = "backup";
     users = {
       paul = import ./users/paul.nix;
     };

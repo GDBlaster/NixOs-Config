@@ -38,6 +38,7 @@
         borgbackup
         pulseview
         burpsuite
+        marp-cli
       ];
     }
     {

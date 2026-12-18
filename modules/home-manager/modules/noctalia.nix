@@ -1,6 +1,7 @@
 {
   config,
   lib,
+  pkgs,
   ...
 }:
 {
@@ -288,7 +289,7 @@
 
       widget = {
         control-center = {
-          custom_image = ./nixos-logo.png;
+          custom_image = "${pkgs.nixos-icons}/share/icons/hicolor/24x24/apps/nix-snowflake.png";
           custom_image_colorize = true;
         };
 

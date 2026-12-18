@@ -9,6 +9,7 @@
 
 {
   imports = [
+    ../overlays/niri.nix
     ./options.nix
     ./laptop.nix
     ./hyprland.nix
@@ -102,6 +103,16 @@
       _module.args.stable = import inputs.nixpkgs-stable {
         inherit (pkgs.stdenv.hostPlatform) system;
         inherit (config.nixpkgs) config;
+      };
+
+      virtualisation.vmVariant = {
+        boot.resumeDevice = lib.mkForce "";
+        virtualisation.qemu.options = [
+          "-vga none"
+          "-device virtio-vga-gl"
+          "-display gtk,gl=on"
+        ];
+
       };
 
       services.tailscale.enable = true;

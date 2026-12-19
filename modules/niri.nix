@@ -2,20 +2,16 @@
   pkgs,
   lib,
   config,
-  niri,
   ...
 }:
 {
-  config = lib.mkif (config.desktop == "niri") {
-    nixpkgs.overlays = [ niri.overlays.niri ];
-
+  config = lib.mkIf (config.desktop == "niri") {
     environment.systemPackages = with pkgs; [
       kitty
       libnotify
       xarchiver
       p7zip
       unrar
-      hyprlock
     ];
 
     programs.niri = {
@@ -46,7 +42,7 @@
       useTextGreeter = true;
       settings = {
         default_session = {
-          command = "${pkgs.tuigreet}/bin/tuigreet --time -r --asterisks --user-menu --cmd start-hyprland";
+          command = "${pkgs.tuigreet}/bin/tuigreet --time -r --asterisks --user-menu --cmd niri-session";
           user = "greeter";
         };
       };
@@ -55,7 +51,6 @@
     systemd.services.numLockOnTty = {
       wantedBy = [ "multi-user.target" ];
       serviceConfig = {
-        # /run/current-system/sw/bin/setleds -D +num < "$tty";
         ExecStart = lib.mkForce (
           pkgs.writeShellScript "numLockOnTty" ''
             for tty in /dev/tty{1..6}; do

@@ -32,7 +32,6 @@
     };
 
     docker-pins.url = "github:GDBlaster/docker-image-pins";
-    niri.url = "github:sodiboo/niri-flake";
   };
 
   outputs =

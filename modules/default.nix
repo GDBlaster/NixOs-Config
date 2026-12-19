@@ -23,6 +23,7 @@
     ./remote-builder.nix
     ./sops.nix
     ./arion
+    ./niri.nix
   ];
 
   config = lib.mkMerge [

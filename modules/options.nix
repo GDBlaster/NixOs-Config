@@ -7,6 +7,7 @@
         "kde"
         "gnome"
         "xfce"
+        "niri"
         "none"
       ];
       default = "none";

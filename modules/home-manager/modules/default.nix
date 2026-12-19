@@ -10,5 +10,6 @@
     ./discord.nix
     ./newsboat.nix
     ./noctalia.nix
+    ./niri
   ];
 }

@@ -107,11 +107,20 @@
         }
       ];
 
-      shell.password_style = "random";
+      shell = {
+        clipboard_enabled = false;
+        clipboard_keep_from_closed_apps = false;
+        font_family = lib.mkForce "FiraCode Nerd Font Propo";
+        password_style = "random";
+        animation.speed = 2;
+      };
 
       lockscreen = {
         enabled = true;
         blur_intensity = 0.7;
+        grace_period_seconds = 1;
+        transition = [ "honeycomb" ];
+        transition_duration = 900;
       };
 
       osd = {
@@ -120,6 +129,8 @@
 
       audio = {
         enable_overdrive = true;
+        enable_notification_sounds = false;
+        enable_screenshot_sounds = false;
       };
 
       wallpaper = {

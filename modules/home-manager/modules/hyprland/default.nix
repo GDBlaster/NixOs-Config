@@ -8,10 +8,11 @@
   imports = [
     ./hyprlock.nix
     ./waybar.nix
-    ./noctalia.nix
   ];
 
   config = lib.mkIf (config.desktop == "hyprland") {
+
+    programs.noctalia.enable = true;
 
     gtk = {
       enable = true;

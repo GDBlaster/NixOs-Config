@@ -9,5 +9,6 @@
     ./starship.nix
     ./discord.nix
     ./newsboat.nix
+    ./noctalia.nix
   ];
 }

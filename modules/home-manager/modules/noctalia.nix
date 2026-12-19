@@ -5,7 +5,6 @@
 }:
 {
   programs.noctalia = {
-    enable = (config.desktop == "hyprland");
     settings = {
       bar.widgets = {
         margin_ends = 0;

@@ -22,6 +22,9 @@
 
   networking.hostName = "wsl";
 
+  networking.networkmanager.enable = lib.mkForce false;
+  networking.wireless.enable = lib.mkForce false;
+
   environment = lib.mkMerge [
     {
       systemPackages = with pkgs; [ ];
